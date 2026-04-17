@@ -12,9 +12,9 @@ third_party {
     day: 17
   }
   identifier {
-    type: "Archive"
-    value: "https://github.com/mockito/mockito/archive/v4.3.0.tar.gz"
-    version: "v4.3.0"
-    primary_source: true
+    type: "Git"
+    value: "https://github.com/mockito/mockito.git"
+    version: "8cdf0cce796a3497460de93abbe395108feae74c"
+    closest_version: "v4.3.0"
   }
 }
